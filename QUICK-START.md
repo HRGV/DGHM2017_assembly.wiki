@@ -1,5 +1,13 @@
 ##QUICK START
-To get started with you workflow please download the little shell script DGHM2017_raw_reads_to_assembly_QC.sh
+To get started with you workflow please please create you own folder e.g. with your name in the save folder 
+
+    mkdir ./save/Harald -p
+
+then enter this folder
+
+   cd ./save/Harald -p
+
+Then download the little shell script DGHM2017_raw_reads_to_assembly_QC.sh
 
 The easiest way to do this is to clone this github repository
 
