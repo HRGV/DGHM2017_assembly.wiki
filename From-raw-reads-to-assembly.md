@@ -92,7 +92,7 @@ The peaks file looks like this:
 
 We have low coverage reads at hands and the genome we are assembling is at a coverave of 9, with its kmer spectral peak reaching down to 5. It is therefore safe to remove all reads that are much lower than this as they will not come from our target genome. We define a _good_ read set by keeping every read at and above coverage 3 with 'highbindepth=3' and 'outhigh=DRR076717_kmerfilt3_fr.fq.gz'.
 
-bbnorm.sh in=DRR076717_all_fr_ktrimr_q2.fq.gz interleaved=t hist=DRR076717_hist.txt peaks=DRR076717_peaks.txt -Xmx10g lowbindepth=1 highbindepth=3 outhigh=DRR076717_kmerfilt3_fr.fq.gz passes=1
+    bbnorm.sh in=DRR076717_all_fr_ktrimr_q2.fq.gz interleaved=t hist=DRR076717_hist.txt peaks=DRR076717_peaks.txt -Xmx10g lowbindepth=1 highbindepth=3 outhigh=DRR076717_kmerfilt3_fr.fq.gz passes=1
 
 ## assemble the reads
 
