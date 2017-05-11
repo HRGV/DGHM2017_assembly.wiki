@@ -23,6 +23,8 @@ to run the script simply type
 
     sh DGHM2017_raw_reads_to_assembly_QC.sh
 
+_AFTER THE LECTURE CONTINUE FROM HERE_
+
 when the script is done you can copy all the results to you local computer - e.g. with scp under linux
 
     scp -r workshop-user@52.59.188.137:/home/workshop-user/save/Harald/ ./Harald/
