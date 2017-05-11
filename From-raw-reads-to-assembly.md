@@ -21,21 +21,25 @@ to run the script simply type
 
 ##edit the script - it is a text file!
 
-there are various text editing programs available, the most common one is nano. You can open a second console to edit in nano while testing the different versions of your script in the other console. <http://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/> is a neat guide how to get work done in nano
+there are various text editing programs available, the most common one is nano. You can open the file in nano to test the different options of your workflow. <http://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/> is a neat guide how to get work done in nano
 
-    nano MYSCRIPT.sh
+    nano DGHM2017_raw_reads_to_assembly_QC.sh
 
 ##run the script
 to run a bash script you use the scripting host sh
 
-    sh MYSCRIPT.sh
+    sh DGHM2017_raw_reads_to_assembly_QC.sh
+
+if you want to know how long it ran, you can use the time command
+
+    time sh DGHM2017_raw_reads_to_assembly_QC.sh
 
 ##commenting
-
-comments can be inserted with the \# character. You can also use the \# to 'comment out' commands you do not want to run e.g. in a test run.
+Comments are a very poweful tool to keep track of what you did with your script. Comments can be inserted after a \# character. You can also use the \# to 'comment out' commands you do not want to run e.g. in a test run.
 
     # this is a comment
     # echo 'Hello world' is not executed
+    echo 'Hello Braunschweig' #will be executed and will print Hello Braunschweig to your console
 
 ## download the raw data
 
