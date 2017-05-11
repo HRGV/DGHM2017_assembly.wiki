@@ -5,7 +5,7 @@ To get started with you workflow please please create you own folder e.g. with y
 
 then enter this folder
 
-    cd ./save/Harald -p
+    cd ./save/Harald
 
 Then download the little shell script DGHM2017_raw_reads_to_assembly_QC.sh
 
