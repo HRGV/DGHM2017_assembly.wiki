@@ -1,5 +1,8 @@
 #Lets assemble!
 #STEP by STEP
+##practice linux
+
+<http://rik.smith-unna.com/command_line_bootcamp/>
 
 ##edit the script - it is a text file!
 
