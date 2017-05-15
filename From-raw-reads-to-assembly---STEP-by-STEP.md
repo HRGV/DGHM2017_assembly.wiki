@@ -1,18 +1,18 @@
-#Lets assemble!
+# Lets assemble!
 
-#STEP by STEP
+# STEP by STEP
 
-##practice linux
+## practice linux
 
 <http://rik.smith-unna.com/command_line_bootcamp/>
 
-##edit the script - it is a text file!
+## edit the script - it is a text file!
 
 there are various text editing programs available, the most common one is nano. You can open the file in nano to test the different options of your workflow. <http://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/> is a neat guide how to get work done in nano
 
     nano DGHM2017_raw_reads_to_assembly_QC.sh
 
-##run the script
+## run the script
 to run a bash script you use the scripting host sh
 
     sh DGHM2017_raw_reads_to_assembly_QC.sh
@@ -21,7 +21,7 @@ if you want to know how long it ran, you can use the time command
 
     time sh DGHM2017_raw_reads_to_assembly_QC.sh
 
-##commenting
+## commenting
 Comments are a very poweful tool to keep track of what you did with your script. Comments can be inserted after a \# character. You can also use the \# to 'comment out' commands you do not want to run e.g. in a test run.
 
     # this is a comment
