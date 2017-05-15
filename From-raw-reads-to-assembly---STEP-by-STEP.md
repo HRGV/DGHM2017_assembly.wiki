@@ -1,5 +1,7 @@
 #Lets assemble!
+
 #STEP by STEP
+
 ##practice linux
 
 <http://rik.smith-unna.com/command_line_bootcamp/>
